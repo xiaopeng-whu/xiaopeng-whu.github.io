@@ -23,6 +23,7 @@ I received my Bachelor's degree in Computer Science and Technology with the Scho
 
 My research interest includes ***reinforcement learning***, ***robotics***, and ***safety***.
 
+I’m open to research collaborations and job opportunities, so please feel free to [email me](mailto:{{ site.author.email }}).
 
 # 🔥 News
 - *2026.09*: &nbsp;🎉 [FAST](https://beingbeyond.github.io/FAST/) was accepted at the Conference on Robot Learning (CoRL).
